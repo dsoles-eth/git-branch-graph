@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "git-branch-graph"
+version = "0.1.0"
+description = "A lightweight desktop utility that maps local git branch relationships and merge history to simplify complex workflows."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["python", "gitpython", "graphviz", "tkinter", "networkx"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/{GITHUB_USERNAME}/git-branch-graph"
